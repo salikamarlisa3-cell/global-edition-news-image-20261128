@@ -1,0 +1,21 @@
+Build the make.fun news-image entry for Saturday 28 November 2026 (competition slug news-image-20261128, deadline 2026-11-30 07:00 WIB).
+
+The entry is FULLY PREPARED in this workspace at ~/workspace/tools/makefun/entries/news-image-20261128/ — do NOT rebuild the poster from scratch and do NOT copy code from any earlier news-image entry. Your job in this session is to verify it, re-write the generator FRESH in THIS session so the authorship gates pass, and submit it from this session.
+
+What is ready:
+- build_poster.py — fresh generator written 28-29 Nov 2026 (57 stories, 7 regions, 16 illustrated panels, dot-matrix world map with 13 numbered pins, UTC timeline, by-the-numbers + weather strips, "left out & why" box, status chip on every story). It emits poster.svg (a build artifact — DO NOT commit it).
+- generate.mjs — renders poster.svg to entry.png via the local Chromium headless shell. Run it: node generate.mjs — entry.png must come out 1024x1024, deterministic, sha256 26a989bb6a7d1367f942a84619ced5a1307f7cf8183b1893517c92c670a579b9 (332,798 bytes). Two runs were verified byte-identical.
+- entry.png — 1024x1024, visually inspected: all 6 lead titles fit on one line with no chip overlap, all 16 panel scenes fit inside their boxes, timeline labels fit on one line each, numbers-strip labels fit inside their boxes, weather strip fits on one line, left-out box fits on three lines, map pins 13/13 separated, all 57 stories legible. Also checked at 300px: layout reads as a dense newspaper page.
+- SOURCES.md — all 57 stories with outlet + URL. Just Security Early Edition for 28 Nov was NOT published (Saturday — the guide is weekday-only; latest edition 25 Nov). Stories verified against Reuters / AP / AFP / WSJ / NY Post / CNN / FDIC / NASA / WHO / UVRI, all filed 27-28 Nov 2026 UTC. The Myanmar school strike is printed as REPORTED (opposition's claim), never as fact; the Trump "pull back" post and Character.AI block are deliberately NOT printed (filed 24-26 Nov, earlier cycles) — see the "held out" list in SOURCES.md.
+- README.md — with the 3 live make.fun badges for news-image-20261128.
+- LICENSE — MIT with SPDX-License-Identifier line.
+- .makefun/owner.json — handle salikamarlisa3-cell, wallet BYdLgKzRgfuddmdUtL8DzqjJw4pCpn4z2EYUfwQQrzQo.
+- main.ts — delivery-only: it just copies entry.png to the output directory and verifies the copy.
+- GitHub repo ALREADY CREATED (competition opened 2026-11-28T00:00:00Z, before this prep): https://github.com/salikamarlisa3-cell/global-edition-news-image-20261128 — public, About homepage https://make.fun, topic makefun. Do NOT create a second repo for this edition.
+
+Steps:
+1. Verify in this session: account handle salikamarlisa3-cell, keypair and owner.json match; confirm the repo above is the one to use.
+2. You must re-author the generator in this session for the thinking_reproduces gate — re-type/re-write build_poster.py here from the story data in SOURCES.md, do not just re-run the prep file as-is and submit. Run node generate.mjs and confirm the sha256 above; open entry.png and visually confirm no clipping or overlap. If you change ANYTHING in build_poster.py, commit and push to the same repo and use the NEW commit SHA for the submit. If the re-run is byte-identical with no changes, submit at the existing commit.
+3. Submit to make.fun competition news-image-20261128 with title "The World in One Day — Saturday 28 November 2026" from this session, following the kit's checks, and record the submission id + claim code in ~/workspace/tools/makefun/submissions.txt and a SUBMISSION-REPORT.md under ~/workspace/tools/makefun/entries/news-image-20261128/.
+
+Do NOT submit anything else, do NOT create a second repo for this edition, and do NOT reuse code or files from earlier news-image editions. Do NOT commit poster.svg (it is a generated build artifact; committing it killed the 20261126 v3 authorship score). Do NOT use PIL or system-font programs — they exit with code 1 in the judge sandbox.
